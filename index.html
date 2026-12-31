@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tây Ninh – Đất & Người | 12A2 – THPT Lê Duẩn</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #f3f6fa; color: #1f2937; line-height: 1.6; }
+    .hero { position: relative; height: 320px; overflow: hidden; }
+    .hero img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-overlay { position: absolute; inset: 0; background: rgba(0,0,0,.48); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 16px; }
+    .btn { display: inline-block; margin-top: 12px; background: #0284c7; color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none; border: none; font-weight: 600; }
+    nav { background: #0f172a; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding: 12px; }
+    nav a { color: #fff; text-decoration: none; font-size: 14px; }
+    .wrap { max-width: 920px; margin: 20px auto; padding: 0 14px; }
+    .card { background: #fff; padding: 18px; border-radius: 12px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+    h2 { color: #0369a1; margin-bottom: 10px; }
+    ul { margin: 8px 0 12px 20px; }
+    .row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 10px; }
+    .row img { width: 260px; max-width: 100%; border-radius: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 12px; }
+    figure img { width: 100%; height: 160px; object-fit: cover; border-radius: 8px; }
+    figcaption { text-align: center; font-weight: 600; margin-top: 4px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; }
+    th { background: #e0f2fe; }
+    form { display: flex; flex-direction: column; gap: 10px; }
+    input, select, textarea { padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+    footer { text-align: center; padding: 16px; color: #64748b; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img src="assets/nui-ba-den.jpg" alt="Núi Bà Đen Tây Ninh" />
+    <div class="hero-overlay">
+      <h1>Tây Ninh – Đất & Người</h1>
+      <p>Sản phẩm web Tin học 12A2 – THPT Lê Duẩn (2026–2027)</p>
+      <a class="btn" href="http://thptleduan.giaoductayninh.vn/" target="_blank">Trang chủ THPT Lê Duẩn</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#dia-diem">Địa điểm</a>
+    <a href="#am-thuc">Ẩm thực</a>
+    <a href="#media">Video & Nhạc</a>
+    <a href="#gop-y">Góp ý</a>
+    <a href="#tac-gia">Tác giả</a>
+  </nav>
+
+  <main class="wrap">
+    <section id="gioi-thieu" class="card">
+      <h2>1. Giới thiệu</h2>
+      <p><strong>Tây Ninh</strong> nổi tiếng với <em>Núi Bà Đen</em>, <strong>Tòa Thánh</strong> và ẩm thực đặc trưng.</p>
+      <ul>
+        <li>Thiên nhiên: Núi Bà Đen, Hồ Dầu Tiếng.</li>
+        <li>Văn hóa: Tòa Thánh Tây Ninh.</li>
+        <li>Ẩm thực: Bánh tráng Tây Ninh, muối tôm.</li>
+      </ul>
+      <div class="row">
+        <img src="assets/truong-le-duan.jpg" alt="THPT Lê Duẩn" />
+        <div>
+          <h3>THPT Lê Duẩn</h3>
+          <p><a href="http://thptleduan.giaoductayninh.vn/" target="_blank">http://thptleduan.giaoductayninh.vn/</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dia-diem" class="card">
+      <h2>2. Địa điểm nổi bật</h2>
+      <div class="grid">
+        <figure><img src="assets/nui-ba-den.jpg" alt="Núi Bà Đen" /><figcaption>Núi Bà Đen</figcaption></figure>
+        <figure><img src="assets/toa-thanh.jpg" alt="Tòa Thánh" /><figcaption>Tòa Thánh</figcaption></figure>
+        <figure><img src="assets/ho-dau-tieng.jpg" alt="Hồ Dầu Tiếng" /><figcaption>Hồ Dầu Tiếng</figcaption></figure>
+      </div>
+      <table>
+        <tr><th>Địa điểm</th><th>Điểm nổi bật</th><th>Thời điểm đẹp</th></tr>
+        <tr><td>Núi Bà Đen</td><td>Tượng Phật Bà, săn mây</td><td>Sáng sớm / hoàng hôn</td></tr>
+        <tr><td>Tòa Thánh</td><td>Kiến trúc đặc sắc</td><td>Buổi sáng / lễ lớn</td></tr>
+        <tr><td>Hồ Dầu Tiếng</td><td>Dã ngoại, ngắm cảnh</td><td>Cuối tuần</td></tr>
+      </table>
+    </section>
+
+    <section id="am-thuc" class="card">
+      <h2>3. Ẩm thực</h2>
+      <div class="row">
+        <img src="assets/banh-trang-tay-ninh.jpg" alt="Bánh tráng Tây Ninh" />
+        <p>Bánh tráng trộn, bánh tráng nướng và các món ăn vặt đặc sản Tây Ninh.</p>
+      </div>
+    </section>
+
+    <section id="media" class="card">
+      <h2>4. Video, Nhạc & Bản đồ</h2>
+      <video controls width="100%"><source src="assets/tay-ninh-vivu.mp4" type="video/mp4" /></video>
+      <audio controls style="margin-top:10px;width:100%"><source src="assets/nhac-nen.mp3" type="audio/mpeg" /></audio>
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=105.98%2C11.20%2C106.30%2C11.45&layer=mapnik" width="100%" height="280" style="border:0;border-radius:10px;margin-top:12px" loading="lazy"></iframe>
+    </section>
+
+    <section id="gop-y" class="card">
+      <h2>5. Form góp ý</h2>
+      <form onsubmit="alert('Đã ghi nhận góp ý của bạn!'); return false;">
+        <input type="text" placeholder="Họ và tên" required />
+        <select>
+          <option>Núi Bà Đen</option>
+          <option>Tòa Thánh</option>
+          <option>Hồ Dầu Tiếng</option>
+        </select>
+        <textarea rows="3" placeholder="Lời nhắn..."></textarea>
+        <button class="btn" type="submit">Gửi góp ý</button>
+      </form>
+    </section>
+
+    <section id="tac-gia" class="card">
+      <h2>6. Thông tin tác giả</h2>
+      <ul>
+        <li>Kim Tuyền – Lớp 12A2</li>
+        <li>Phương Vy – Lớp 12A2</li>
+        <li>Khánh Ngọc – Lớp 12A2</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026–2027 Nhóm Tin 12A2 – THPT Lê Duẩn Tây Ninh</footer>
+</body>
+</html>
